@@ -1,0 +1,17 @@
+# 编译产物
+*.obj
+*.asi
+*.pdb
+*.lib
+*.exp
+*.ilk
+*.exe
+
+# 运行日志与配置
+*.log
+*.ini
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
